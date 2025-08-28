@@ -1,0 +1,84 @@
+ {
+  "materias": [
+    {
+      "id": 105,
+      "nome": "Química Orgânica",
+      "professor": "Profa. Ana Mendes",
+      "area_conhecimento": "Ciências da Natureza",
+      "carga_horaria_semanal": 5,
+      "ementa": "Estudo das estruturas, propriedades e reações de compostos baseados em carbono, com foco em hidrocarbonetos e funções orgânicas."
+    },
+    {
+      "id": 106,
+      "nome": "Proteínas",
+      "professor": "Prof. Thiago",
+      "area_conhecimento": "Ciências da Natureza",
+      "carga_horaria_semanal": 6,
+      "ementa": "Análise da estrutura, função e metabolismo das proteínas, abordando sua importância biológica e aplicações em biotecnologia."
+    },
+    {
+      "id": 107,
+      "nome": "Física Mecânica",
+      "professor": "Prof. Carlos Souza",
+      "area_conhecimento": "Ciências Exatas",
+      "carga_horaria_semanal": 4,
+      "ementa": "Estudo do movimento dos corpos, leis de Newton, energia, trabalho e conservação da quantidade de movimento."
+    },
+    {
+      "id": 108,
+      "nome": "História do Brasil",
+      "professor": "Profa. Mariana Ribeiro",
+      "area_conhecimento": "Ciências Humanas",
+      "carga_horaria_semanal": 3,
+      "ementa": "Análise dos principais períodos da história brasileira, desde a colonização até a contemporaneidade."
+    },
+    {
+      "id": 109,
+      "nome": "Álgebra Linear",
+      "professor": "Prof. Ricardo Lima",
+      "area_conhecimento": "Matemática",
+      "carga_horaria_semanal": 5,
+      "ementa": "Vetores, matrizes, determinantes, sistemas lineares e aplicações em diversas áreas da ciência."
+    },
+    {
+      "id": 110,
+      "nome": "Literatura Brasileira",
+      "professor": "Profa. Juliana Alves",
+      "area_conhecimento": "Linguagens e Códigos",
+      "carga_horaria_semanal": 3,
+      "ementa": "Estudo dos principais movimentos literários brasileiros, autores representativos e análise de obras clássicas."
+    },
+    {
+      "id": 111,
+      "nome": "Geografia Econômica",
+      "professor": "Prof. Eduardo Nascimento",
+      "area_conhecimento": "Ciências Humanas",
+      "carga_horaria_semanal": 4,
+      "ementa": "Estudo da distribuição espacial das atividades econômicas e sua relação com os recursos naturais e sociais."
+    },
+    {
+      "id": 112,
+      "nome": "Cálculo Diferencial e Integral",
+      "professor": "Profa. Camila Duarte",
+      "area_conhecimento": "Matemática",
+      "carga_horaria_semanal": 6,
+      "ementa": "Funções, limites, derivadas, integrais e suas aplicações em problemas de física, economia e engenharia."
+    },
+    {
+      "id": 113,
+      "nome": "Biologia Celular",
+      "professor": "Prof. Marcelo Ferreira",
+      "area_conhecimento": "Ciências Biológicas",
+      "carga_horaria_semanal": 5,
+      "ementa": "Estrutura e função das células, organelas, processos metabólicos e mecanismos de divisão celular."
+    },
+    {
+      "id": 114,
+      "nome": "Sociologia",
+      "professor": "Profa. Beatriz Oliveira",
+      "area_conhecimento": "Ciências Humanas",
+      "carga_horaria_semanal": 2,
+      "ementa": "Introdução às principais teorias sociológicas, análise das instituições sociais e estudo das transformações contemporâneas."
+    }
+  ]
+}
